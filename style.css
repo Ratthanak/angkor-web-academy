@@ -47,8 +47,8 @@
   --toc-width: 230px;
 
   /* Typography */
-  --font-sans: 'Inter', 'Noto Sans Khmer', 'Khmer OS Battambang', system-ui, -apple-system, sans-serif;
-  --font-display: 'Poppins', 'Noto Sans Khmer', 'Khmer OS Battambang', sans-serif;
+  --font-sans: 'Times New Roman', 'Khmer OS Battambang', 'Battambang', Times, serif;
+  --font-display: 'Times New Roman', 'Khmer OS Battambang', 'Battambang', Times, serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
 
   /* Transitions */
@@ -450,6 +450,14 @@ button, input, textarea, select {
   box-shadow: var(--shadow-lg);
   position: relative;
   overflow: hidden;
+}
+
+.hero-section > *,
+.dashboard-grid > *,
+.course-cards-grid > *,
+.tutorial-layout > *,
+.playground-body > * {
+  min-width: 0;
 }
 
 .hero-badge {
@@ -1297,6 +1305,31 @@ body.presentation-mode pre.code-pre {
   background: var(--secondary-light);
   color: var(--secondary);
   border-color: var(--secondary);
+}
+
+/* Mobile Sidebar Backdrop & Close Button */
+.sidebar-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: 45;
+}
+
+.sidebar-backdrop.open {
+  display: block;
+}
+
+.sidebar-close-btn {
+  display: none;
+  width: 100%;
+  margin-bottom: 0.65rem;
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-alt);
+  font-weight: 700;
+  cursor: pointer;
 }
 
 .certificate-preview {
