@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Lessons - Angkor Web Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="css">
+  <header class="top-header">
+    <div class="header-left">
+      <button type="button" class="mobile-menu-btn" id="sidebarToggleBtn" aria-label="បើកបញ្ជីមេរៀន">📚</button>
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="បើកម៉ឺនុយ">☰</button>
+      <a href="index.html" class="brand-logo">
+        <span class="brand-icon">&lt;/&gt;</span>
+        <span>
+          Angkor Web Academy
+          <span class="brand-subtitle">CSS3 Tutorial (75 មេរៀន)</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="html-lessons.html" class="nav-link">HTML Lessons</a>
+      <a href="css-lessons.html" class="nav-link active">CSS Lessons</a>
+      <a href="javascript-lessons.html" class="nav-link">JavaScript Lessons</a>
+      <a href="index.html#projectsSection" class="nav-link">Exercises</a>
+      <a href="css-lessons.html?lesson=css-71" class="nav-link">Quizzes</a>
+      <a href="index.html#aboutSection" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="global-search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="search" class="global-search-input" id="globalSearchInput" placeholder="ស្វែងរកមេរៀន..." aria-label="ស្វែងរកមេរៀន">
+        <div class="search-results-dropdown" id="searchResultsDropdown"></div>
+      </div>
+      <button type="button" class="icon-btn" id="themeToggleBtn">🌙 Dark</button>
+    </div>
+  </header>
+
+  <div class="tutorial-layout">
+    <aside class="left-sidebar" id="leftSidebar" aria-label="CSS Curriculum Sidebar">
+      <div class="sidebar-top">
+        <input type="search" class="sidebar-search" id="sidebarSearch" placeholder="🔍 ត្រងមេរៀន CSS..." aria-label="ត្រងមេរៀន">
+        <div class="sidebar-progress-mini">
+          <span>វឌ្ឍនភាព CSS</span>
+          <span id="sidebarProgressText">0/75 (0%)</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="sidebarProgressBar" style="width:0%;"></div></div>
+      </div>
+      <div class="sidebar-scroll" id="sidebarScroll"></div>
+    </aside>
+
+    <main class="lesson-main" id="lessonMain"></main>
+
+    <aside class="right-toc" aria-label="Table of Contents">
+      <div class="toc-title">មាតិកាមេរៀន (TOC)</div>
+      <ul class="toc-list" id="tocList"></ul>
+    </aside>
+  </div>
+
+  <script src="data/lesson-builder.js"></script>
+  <script src="data/html-lessons.js"></script>
+  <script src="data/css-lessons.js"></script>
+  <script src="data/js-lessons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

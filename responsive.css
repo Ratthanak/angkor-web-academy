@@ -1,0 +1,124 @@
+/* ==========================================================================
+   Khmer Web Development Academy - Responsive Stylesheet
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .tutorial-layout {
+    grid-template-columns: var(--sidebar-width) 1fr;
+  }
+  .right-toc {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+  }
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  .course-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .global-search-wrapper {
+    width: 180px;
+  }
+  .playground-body {
+    grid-template-columns: 1fr;
+  }
+  .pg-editor-pane {
+    border-right: none;
+    border-bottom: 1px solid #334155;
+  }
+}
+
+@media (max-width: 860px) {
+  .mobile-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-color);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75rem 1rem;
+    box-shadow: var(--shadow-lg);
+    z-index: 95;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .tutorial-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left-sidebar {
+    position: fixed;
+    top: var(--header-height);
+    left: -100%;
+    width: min(85vw, 310px);
+    height: calc(100vh - var(--header-height));
+    transition: left 0.25s ease;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .left-sidebar.open {
+    left: 0;
+  }
+
+  .lesson-main {
+    padding: 1.25rem 1rem;
+  }
+
+  .quiz-options-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .top-header {
+    padding: 0 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  .global-search-wrapper {
+    width: 135px;
+  }
+
+  .search-results-dropdown {
+    width: 280px;
+    right: -40px;
+  }
+
+  .hero-title {
+    font-size: 1.65rem;
+  }
+
+  .lesson-title {
+    font-size: 1.45rem;
+  }
+
+  .lesson-section {
+    padding: 1.15rem 1rem;
+  }
+
+  .lesson-nav-footer {
+    flex-direction: column;
+  }
+}

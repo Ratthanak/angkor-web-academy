@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angkor Web Academy - រៀន HTML, CSS & JavaScript ជាភាសាខ្មែរ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="home">
+  <!-- Header / Navigation Bar -->
+  <header class="top-header">
+    <div class="header-left">
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="បើកម៉ឺនុយ">☰</button>
+      <a href="index.html" class="brand-logo">
+        <span class="brand-icon">&lt;/&gt;</span>
+        <span>
+          Angkor Web Academy
+          <span class="brand-subtitle">រៀន HTML • CSS • JavaScript ជាភាសាខ្មែរ</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="html-lessons.html" class="nav-link">HTML Lessons</a>
+      <a href="css-lessons.html" class="nav-link">CSS Lessons</a>
+      <a href="javascript-lessons.html" class="nav-link">JavaScript Lessons</a>
+      <a href="#projectsSection" class="nav-link">Exercises &amp; Projects</a>
+      <a href="html-lessons.html?lesson=html-59" class="nav-link">Quizzes</a>
+      <a href="#aboutSection" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="global-search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="search" class="global-search-input" id="globalSearchInput" placeholder="ស្វែងរកមេរៀន (235+)..." aria-label="ស្វែងរកមេរៀន">
+        <div class="search-results-dropdown" id="searchResultsDropdown"></div>
+      </div>
+      <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="ប្តូរពណ៌ Dark ឬ Light">🌙 Dark</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div>
+        <span class="hero-badge">🎓 វេទិកាសិក្សា Web Development ជាភាសាខ្មែរ (235 មេរៀន)</span>
+        <h1 class="hero-title">រៀនបង្កើតគេហទំព័រ <span>HTML, CSS &amp; JavaScript</span> ពីសូន្យដល់ជំនាញ</h1>
+        <p class="hero-desc">
+          ឯកសារសិក្សាពេញលេញសម្រាប់សិស្សានុសិស្ស អ្នកចាប់ផ្តើមរៀន Programming និងគ្រូបង្រៀន។
+          ពន្យល់ច្បាស់លាស់ជាភាសាខ្មែរ រក្សាទុកពាក្យបច្ចេកទេសជាភាសាអង់គ្លេស និងមាន Code Playground សាកល្បងផ្ទាល់។
+        </p>
+        <div class="hero-actions">
+          <a href="html-lessons.html" class="btn btn-primary">🚀 ចាប់ផ្តើមរៀន HTML</a>
+          <a href="css-lessons.html" class="btn btn-secondary">🎨 រៀន CSS3</a>
+          <a href="javascript-lessons.html" class="btn btn-accent">⚡ រៀន JavaScript</a>
+        </div>
+      </div>
+      <div class="hero-preview-card">
+        <div class="hero-preview-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span style="margin-left:0.5rem;">index.html — Visual Playground</span>
+        </div>
+        <pre class="hero-preview-code"><code>&lt;!-- ១. HTML Structure --&gt;
+&lt;h1 id="title"&gt;សួស្តី Web Developer!&lt;/h1&gt;
+
+/* ២. CSS Styling */
+#title {
+  color: #60a5fa;
+  font-family: 'Noto Sans Khmer', sans-serif;
+}
+
+// ៣. JavaScript Interactivity
+const btn = document.getElementById('startBtn');
+btn.addEventListener('click', () =&gt; {
+  console.log('រៀនដោយអនុវត្តផ្ទាល់! 🚀');
+});</code></pre>
+      </div>
+    </section>
+
+    <!-- Student Learning Dashboard -->
+    <section class="dashboard-grid" aria-label="Learning Dashboard">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">📊 ផ្ទាំងតាមដានការសិក្សា (Learning Dashboard)</h2>
+          <span class="pill-badge pill-beginner" id="statXp">20 XP</span>
+        </div>
+        <div style="background:var(--bg-surface-alt);padding:1.1rem;border-radius:var(--radius-md);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+          <div>
+            <span style="font-size:0.8rem;color:var(--text-light);">បន្តការសិក្សាចុងក្រោយ (Continue Learning)</span>
+            <h3 id="continueTitle" style="margin-top:0.2rem;">HTML Home</h3>
+          </div>
+          <a href="html-lessons.html" id="continueBtn" class="btn btn-accent btn-sm">បន្តមេរៀន →</a>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-number" id="statCompletedLessons">0</div>
+            <div class="stat-label">មេរៀនបានរៀនរួច</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" id="statBookmarksCount">0</div>
+            <div class="stat-label">មេរៀនបានរក្សាទុក</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" id="statQuizAvg">0 តេស្ត</div>
+            <div class="stat-label">តេស្តបានបញ្ចប់</div>
+          </div>
+        </div>
+
+        <div style="margin-top:1.25rem;">
+          <h3 style="font-size:0.95rem;margin-bottom:0.5rem;">🔖 មេរៀនដែលបានរក្សាទុក (Bookmarks)</h3>
+          <div id="bookmarksList" style="border:1px solid var(--border-color);border-radius:var(--radius-md);overflow:hidden;"></div>
+        </div>
+
+        <div style="margin-top:1.25rem;">
+          <h3 style="font-size:0.95rem;margin-bottom:0.5rem;">🏅 សញ្ញាសម្គាល់ស្នាដៃ (Badges)</h3>
+          <div class="badges-row" id="badgesRow"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">🔥 វឌ្ឍនភាពប្រចាំសប្តាហ៍</h2>
+        </div>
+        <p style="font-size:0.9rem;color:var(--text-muted);">រក្សាទម្លាប់សិក្សារាល់ថ្ងៃដើម្បីស្ទាត់ជំនាញ Web Development!</p>
+        <div class="streak-days" id="streakDaysRow">
+          <div class="streak-day">⚡<br>Mon</div>
+          <div class="streak-day">⚡<br>Tue</div>
+          <div class="streak-day">⚡<br>Wed</div>
+          <div class="streak-day">⚡<br>Thu</div>
+          <div class="streak-day">⚡<br>Fri</div>
+        </div>
+        <div style="margin-top:1.25rem;">
+          <h3 style="font-size:0.95rem;margin-bottom:0.5rem;">🕒 សកម្មភាពថ្មីៗ (Recent Activities)</h3>
+          <ul id="recentActivitiesList" style="padding-left:1.2rem;font-size:0.86rem;color:var(--text-muted);"></ul>
+        </div>
+        <div style="margin-top:1.25rem;display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline btn-sm" id="exportProgressBtn">💾 Export Progress</button>
+          <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+            📂 Import Progress <input type="file" id="importProgressInput" accept=".json" style="display:none;">
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificate Generator -->
+    <section class="card" style="margin-bottom:2rem;" aria-label="Certificate Generator">
+      <div class="card-header">
+        <h2 class="card-title">🎓 បង្កើតវិញ្ញាបនបត្របញ្ជាក់ការសិក្សា (Certificate)</h2>
+      </div>
+      <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+        <input type="text" id="certNameInput" class="global-search-input" style="width:260px;padding-left:0.9rem;" placeholder="បញ្ចូលឈ្មោះសិស្ស (ឧ. សុខ ដារ៉ា)...">
+        <select id="certCourseSelect" class="global-search-input" style="width:200px;padding-left:0.9rem;">
+          <option value="HTML5">វគ្គ HTML5</option>
+          <option value="CSS3">វគ្គ CSS3</option>
+          <option value="JavaScript">វគ្គ JavaScript</option>
+          <option value="Full Front-End (HTML, CSS & JS)">Full Front-End</option>
+        </select>
+        <button type="button" class="btn btn-primary btn-sm" id="generateCertBtn">✨ បង្កើតវិញ្ញាបនបត្រ</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.print()">🖨️ Print</button>
+      </div>
+      <div id="certPreviewBox"></div>
+    </section>
+
+    <!-- Course Overview Cards -->
+    <section aria-label="Course Overview">
+      <h2 style="margin-bottom:1rem;font-family:var(--font-display);">📚 វគ្គសិក្សាទាំង ៣ (Course Overview)</h2>
+      <div class="course-cards-grid">
+        <article class="card card-hover course-card">
+          <div>
+            <div class="course-icon" style="background:#ffedd5;color:#c2410c;">HTML5</div>
+            <h3>១. HTML Tutorial (63 មេរៀន)</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin:0.5rem 0 1rem;">
+              រៀនបង្កើតគ្រោងឆ្អឹងគេហទំព័រ៖ Tags, Tables, Forms, Semantic Elements, Canvas, SVG, និង HTML5 APIs។
+            </p>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:0.8rem;">
+              <span>វឌ្ឍនភាព</span>
+              <span id="htmlProgText">0/63 មេរៀន</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="htmlProgBar" style="width:0%;"></div></div>
+            <a href="html-lessons.html" class="btn btn-primary" style="width:100%;margin-top:0.75rem;">ចូលរៀន HTML →</a>
+          </div>
+        </article>
+
+        <article class="card card-hover course-card css-card">
+          <div>
+            <div class="course-icon" style="background:#dbeafe;color:#1d4ed8;">CSS3</div>
+            <h3>២. CSS Tutorial (75 មេរៀន)</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin:0.5rem 0 1rem;">
+              រៀនតុបតែងគេហទំព័រឱ្យស្រស់ស្អាត៖ Box Model, Flexbox, Grid, Animations, Responsive Design និង Dark Mode។
+            </p>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:0.8rem;">
+              <span>វឌ្ឍនភាព</span>
+              <span id="cssProgText">0/75 មេរៀន</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="cssProgBar" style="width:0%;"></div></div>
+            <a href="css-lessons.html" class="btn btn-secondary" style="width:100%;margin-top:0.75rem;">ចូលរៀន CSS →</a>
+          </div>
+        </article>
+
+        <article class="card card-hover course-card js-card">
+          <div>
+            <div class="course-icon" style="background:#fef9c3;color:#a16207;">JS</div>
+            <h3>៣. JavaScript Tutorial (97 មេរៀន)</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin:0.5rem 0 1rem;">
+              រៀនសរសេរកម្មវិធីលើវេប៖ Variables, Functions, Arrays, DOM Manipulation, Async/Await, Fetch API និង Web Storage។
+            </p>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:0.8rem;">
+              <span>វឌ្ឍនភាព</span>
+              <span id="jsProgText">0/97 មេរៀន</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="jsProgBar" style="width:0%;"></div></div>
+            <a href="javascript-lessons.html" class="btn btn-accent" style="width:100%;margin-top:0.75rem;">ចូលរៀន JavaScript →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Code Playground -->
+    <section id="playgroundSection" style="margin-bottom:2.5rem;">
+      <h2 style="margin-bottom:0.5rem;font-family:var(--font-display);">⚡ សាកល្បងសរសេរកូដផ្ទាល់ (Interactive Code Playground)</h2>
+      <p style="color:var(--text-muted);margin-bottom:1rem;">សរសេរកូដ HTML, CSS និង JavaScript រួចចុច <strong>Run Code</strong> (ឬ Ctrl + Enter) ដើម្បីមើលលទ្ធផលភ្លាមៗ។</p>
+      <div class="playground-container" id="homePlayground"></div>
+    </section>
+
+    <!-- Mini Projects & Final Projects -->
+    <section id="projectsSection" style="margin-bottom:2.5rem;">
+      <h2 style="margin-bottom:0.5rem;font-family:var(--font-display);">🛠️ គម្រោងអនុវត្តសម្រាប់សិស្ស (Mini &amp; Final Projects)</h2>
+      <p style="color:var(--text-muted);margin-bottom:1rem;">អនុវត្តបង្កើតគម្រោងជាក់ស្តែង ដើម្បីពង្រឹងជំនាញសរសេរកូដរបស់អ្នក។</p>
+      <div class="filter-tabs" id="projectFilterTabs">
+        <button type="button" class="filter-tab active" data-cat="ALL">ទាំងអស់</button>
+        <button type="button" class="filter-tab" data-cat="HTML">HTML Projects</button>
+        <button type="button" class="filter-tab" data-cat="CSS">CSS Projects</button>
+        <button type="button" class="filter-tab" data-cat="JavaScript">JavaScript Projects</button>
+        <button type="button" class="filter-tab" data-cat="Final Project">Final Project</button>
+      </div>
+      <div class="course-cards-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- Glossary -->
+    <section id="glossarySection" style="margin-bottom:2.5rem;">
+      <h2 style="margin-bottom:1rem;font-family:var(--font-display);">📖 វចនានុក្រមពាក្យបច្ចេកទេស (Glossary)</h2>
+      <div class="course-cards-grid" id="glossaryGrid"></div>
+    </section>
+
+    <!-- FAQ & About Us -->
+    <section id="aboutSection" class="dashboard-grid">
+      <div>
+        <h2 style="margin-bottom:1rem;font-family:var(--font-display);">❓ សំណួរដែលសិស្សតែងតែសួរ (FAQ)</h2>
+        <div id="faqList"></div>
+      </div>
+      <div class="card">
+        <h2 class="card-title" style="margin-bottom:0.75rem;">🏫 អំពី Angkor Web Academy</h2>
+        <p style="color:var(--text-muted);margin-bottom:0.75rem;">
+          គេហទំព័រនេះត្រូវបានបង្កើតឡើងក្នុងគោលបំណងផ្តល់ជាឯកសារសិក្សាផ្នែក Web Development ជាភាសាខ្មែរដ៏សម្បូរបែប និងងាយស្រួលយល់។
+        </p>
+        <h4 style="margin-bottom:0.35rem;">👨‍🏫 គោលការណ៍ ៣ សម្រាប់គ្រូ និងសិស្ស៖</h4>
+        <ol style="padding-left:1.25rem;color:var(--text-muted);font-size:0.9rem;">
+          <li><strong>រៀនជាភាសាខ្មែរ៖</strong> ពន្យល់លម្អិត ប៉ុន្តែរក្សា Technical Terms ជាភាសាអង់គ្លេស។</li>
+          <li><strong>Learn by Doing៖</strong> រាល់មេរៀនមាន Code និងលំហាត់អនុវត្តផ្ទាល់។</li>
+          <li><strong>Teacher-Friendly៖</strong> គ្រូអាចបើកមេរៀន បង្ហាញ Code និងប្រើសំណួរសាកល្បងសិស្ស។</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 <strong>Angkor Web Academy</strong> — បង្កើតឡើងសម្រាប់សិស្សានុសិស្ស និងគ្រូបង្រៀនកម្ពុជា។</p>
+  </footer>
+
+  <script src="data/lesson-builder.js"></script>
+  <script src="data/html-lessons.js"></script>
+  <script src="data/css-lessons.js"></script>
+  <script src="data/js-lessons.js"></script>
+  <script src="data/projects-glossary.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
