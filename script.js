@@ -109,11 +109,22 @@
     }
     const sidebarToggleBtn = document.getElementById('sidebarToggleBtn');
     const leftSidebar = document.getElementById('leftSidebar');
+    const sidebarBackdrop = document.getElementById('sidebarBackdrop');
+    const sidebarCloseBtn = document.getElementById('sidebarCloseBtn');
+
+    function closeSidebar() {
+      leftSidebar?.classList.remove('open');
+      sidebarBackdrop?.classList.remove('open');
+    }
+
     if (sidebarToggleBtn && leftSidebar) {
       sidebarToggleBtn.addEventListener('click', () => {
         leftSidebar.classList.toggle('open');
+        sidebarBackdrop?.classList.toggle('open');
       });
     }
+    sidebarCloseBtn?.addEventListener('click', closeSidebar);
+    sidebarBackdrop?.addEventListener('click', closeSidebar);
   }
 
   function initGlobalSearch() {
@@ -406,6 +417,7 @@ ${code.html}
             renderLesson(found);
             renderSidebar(sidebarSearch.value);
             document.getElementById('leftSidebar')?.classList.remove('open');
+            document.getElementById('sidebarBackdrop')?.classList.remove('open');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }
         });
