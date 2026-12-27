@@ -203,9 +203,17 @@
     font-size: 1.35rem;
   }
 
+  .lesson-toolbar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+  }
+
   .lesson-toolbar .btn {
-    flex: 1 1 auto;
+    width: 100%;
     min-height: 38px;
+    font-size: 0.78rem;
+    padding: 0.35rem 0.5rem;
   }
 
   .lesson-section {
