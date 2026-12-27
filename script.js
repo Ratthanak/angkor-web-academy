@@ -59,16 +59,15 @@
   }
 
   function highlightCode(raw) {
-    let html = escapeHtml(raw);
-    // Comments
-    html = html.replace(/(\/\/[^\n]*|\/\*[\s\S]*?\*\/|&lt;!--[\s\S]*?--&gt;)/g, '<span class="tok-com">$1</span>');
-    // Strings
-    html = html.replace(/(&quot;[^&]*?&quot;|'[^']*?'|`[^`]*?`)/g, '<span class="tok-str">$1</span>');
-    // HTML tags
-    html = html.replace(/(&lt;\/?[a-zA-Z0-9-]+(?:\s|&gt;))/g, '<span class="tok-tag">$1</span>');
-    // JS keywords
-    html = html.replace(/\b(const|let|var|function|return|if|else|for|while|switch|case|break|continue|class|import|export|async|await|try|catch|new|document|window|console)\b/g, '<span class="tok-kw">$1</span>');
-    return html;
+    const escaped = escapeHtml(raw);
+    const tokenRegex = /(\/\/[^\n]*|\/\*[\s\S]*?\*\/|&lt;!--[\s\S]*?--&gt;)|("[^"\n]*"|'[^'\n]*'|`[^`\n]*`)|(&lt;\/?[a-zA-Z0-9-]+(?:\s|&gt;|&lt;|$))|\b(const|let|var|function|return|if|else|for|while|switch|case|break|continue|class|import|export|async|await|try|catch|new|document|window|console)\b/g;
+    return escaped.replace(tokenRegex, (match, com, str, tag, kw) => {
+      if (com) return `<span class="tok-com">${com}</span>`;
+      if (str) return `<span class="tok-str">${str}</span>`;
+      if (tag) return `<span class="tok-tag">${tag}</span>`;
+      if (kw) return `<span class="tok-kw">${kw}</span>`;
+      return match;
+    });
   }
 
   function logActivity(text) {
